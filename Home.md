@@ -1,0 +1,1 @@
+Welcome to Sonic the Hedgehog in Doom! This is a Doom mod for the GZDoom source port that adds in Sonic the Hedgehog as a playable character, as well as a few new weapons and other stuff!
