@@ -1,6 +1,8 @@
 ## Welcome
 Welcome to Sonic the Hedgehog in Doom! This is a Doom mod for the GZDoom source port that adds in Sonic the Hedgehog as a playable character, as well as a few new weapons and other stuff!
 
+> **Note:** This wiki assumes you're using the bleeding edge version of the mod. For information about the current release, see the [README file](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/README.md).
+
 ## Installing and playing
 You can download this mod by going to the [releases page](https://www.github.com/CutieGorlAstrid/sonicdoom/releases) and downloading the most recent release version, or [downloading a .ZIP file of the repository](https://github.com/CutieGorlAstrid/sonicdoom/archive/master.zip) for the in-development version!
 
