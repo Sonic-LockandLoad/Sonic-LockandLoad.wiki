@@ -1,16 +1,16 @@
 This mod includes custom skill levels, replacing the original Doom skill levels.
 
 ## _Piece of cake!_
-This is the easiest skill. You take a quarter of your usual damage and enemies have triple their usual health. This difficulty is barely a challenge, and really should only be played if you just want to have a relaxed experience.
+This is the easiest skill. You take a quarter of your usual damage and enemies don't spawn that much. It still can be pretty fun, but you're probably going to want to advance to a higher difficulty.
 
 ## _Bring it on!_
-This is the default skill. Just like before, your enemies have triple their usual health, but you take full damage. There are also more enemies. It's a slight increase in difficulty, but still not really that challenging.
+This is the default skill. Your enemies will have a bit more health than usual and they'll spawn frequently. This is really the difficulty you'll want to start at.
 
 ## _I can still fly!_
-This is the preferred skill for players who want a challenge but still want to feel powerful. Enemies have triple health like usual, and you take double damage. Enemies are all over the place.
+This is the preferred skill for players who want a challenge but still want to feel powerful. Enemies have double their usual health, and you take double damage. Enemies are all over the place.
 
 ## _Now I'll show you!_
-This is the most challenging skill that's actually possible to beat. Same properties as *I can still fly!*, but enemies now have six times their usual health rather than three.
+This is the most challenging skill that's actually possible to beat. Same properties as *I can still fly!*, but enemies have a bit more health.
 
 ## _I'm the coolest!_
 This skill level is super hard and you won't beat it. You just won't. And if you can, I'll send you 50 virtual moneys.
