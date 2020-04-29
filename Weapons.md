@@ -10,6 +10,11 @@ Attempting a Boost with less than 15 Chaos Energy will cause you to dash forward
 ### Drift
 Pressing and holding the secondary fire button will cause you to drift across the ground or air at a continuous speed. The damage output of this attack essentially replaces the chainsaw.
 
+## Caliburn
+Replacing the chainsaw, Caliburn is a sword that can land a maximum of seven hits, the first and last hit being the least powerful. In Super form, the damage output of this weapon is increased tenfold.
+### Soul Surge
+The secondary attack of this weapon is the Soul Surge. This attack is both a hitscan and a melee attack, with the melee portion of the attack having the capability to kill any enemy. Draws from your Soul Surge points, which are collected from Soul rings scattered around the level or dropped by Lost Souls.
+
 ## Speedforce Pistol
 Replacing the standard pistol, the Speedforce Pistol is a rapid-fire handheld railgun that has the capability to instantly kill the lower level demons on the lower difficulties. This uses 1 Chaos Energy per shot, so it's a decent ranged option that won't spend all your energy.
 ### Charged Blast
