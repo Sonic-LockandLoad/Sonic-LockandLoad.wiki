@@ -6,7 +6,7 @@ You'll need to have primary fire and secondary fire bound to controls to use mos
 ## Unarmed
 ![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/STFST01.png) "I can still fight, even *without* weapons!"
 ### Boost
-![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/STFST01.png) "My Boost technique is perfect for ramming some demons into some walls!"
+![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/STFST01.png) "My Boost technique is perfect for ramming some demons' heads in!"
 
 Press the primary fire button to Boost. You'll dash forwards and deal a high amount of damage to anyone in your way.
 
@@ -33,17 +33,17 @@ Secondary fire for this weapon will fire a blast four times as powerful as the s
 ## Speedy Shotgun ![](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/SPEGA0.png)
 ![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/STFST01.png) "Tails just found this old shotgun lying around and modified it a bit!"
 
-Replacing the standard shotgun, the Speedy Shotgun is what you get on the box - an automatic shotgun. It costs 2 Chaos Energy to fire.
+Replacing the standard shotgun, the Speedy Shotgun is what you get on the box - an automatic shotgun. It costs 5 Chaos Energy to fire.
 ### Widespread Shot
-Secondary fire for this weapon will fire a blast with a massive range.
+Secondary fire for this weapon will fire a blast with a massive range, which costs 120 Chaos Energy to perform.
 
 ## Eclipse Blaster ![](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/ECLIA0.png)
 ![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/STFST01.png) "This one's my favorite!!"
 
-A modified version of the plasma rifle, the Eclipse Blaster fires fast projectiles at a rapid rate. It has a super high knockback value, so it can be used for getting enemies out of the way. 
+A modified version of the plasma rifle, the Eclipse Blaster fires fast projectiles at a rapid rate. It has a super high knockback value, so it can be used for getting enemies out of the way. Like the Speedy Shotgun, it uses 5 Chaos Energy per shot, but at a considerably faster rate.
 
 ### Chaos Regeneration
-Holding down the secondary fire button will gradually convert your Chaos Energy to Rings by a factor of 4. This can be used to heal yourself in a pinch.
+Holding down the secondary fire button will gradually convert your Chaos Energy to Rings by a factor of 4. This can be used to heal yourself in a tight spot.
 
 
 ## Rocket Stream
