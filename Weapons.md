@@ -1,4 +1,4 @@
-![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/STFST01.png) "Wait, what? I need weapons? I can't just jump on these guys' heads? Eh, whatever..."
+![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/face/STFST01.png) "Wait, what? I need weapons? I can't just jump on these guys' heads? Eh, whatever..."
 
 This mod features some custom weapons. They all draw from the same ammo pool, Chaos Energy.
 You'll need to have primary fire and secondary fire bound to controls to use most of these.
