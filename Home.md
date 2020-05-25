@@ -1,7 +1,7 @@
 ## Welcome
 Welcome to Sonic the Hedgehog in Doom! This is a Doom mod for the GZDoom source port that adds in Sonic the Hedgehog as a playable character, as well as a few new weapons and other stuff!
 
-![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/STFST01.png) "Hey! It's me, Sonic! I dunno how I ended up in this world overrun with demons, but I guess I gotta clean it all up!"
+![sonic head](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/face/STFST01.png) "Hey! It's me, Sonic! I dunno how I ended up in this world overrun with demons, but I guess I gotta clean it all up!"
 
 ## Installing and playing
 You can download this mod by going to the [releases page](https://www.github.com/CutieGorlAstrid/sonicdoom/releases) and downloading the most recent release version, or [downloading a .ZIP file of the repository](https://github.com/CutieGorlAstrid/sonicdoom/archive/master.zip) for the in-development version.
