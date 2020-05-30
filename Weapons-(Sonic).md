@@ -27,9 +27,9 @@ Replacing the standard shotgun, the Speedy Shotgun is what you get on the box - 
 ### Widespread Shot
 Secondary fire for this weapon will fire a blast with a wide range, which costs 60 Chaos Energy to perform.
 
-## Eclipse Blaster ![](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/weapons/eclipse/ECLIA0.png)
+## Eclipse Blaster Mk. V ![](https://github.com/CutieGorlAstrid/sonicdoom/blob/master/sprites/weapons/eclipse/ECLIA0.png)
 
-A modified version of the plasma rifle, the Eclipse Blaster fires fast projectiles at a rapid rate. It has a super high knockback value, so it can be used for getting enemies out of the way. Like the Speedy Shotgun, it uses 5 Chaos Energy per shot, but at a considerably faster rate.
+A modified version of the plasma rifle, the Eclipse Blaster fires fast projectiles at a rapid rate. It has a  high knockback value, so it can be used for getting enemies out of the way. Like the Speedy Shotgun, it uses 5 Chaos Energy per shot, but at a considerably faster rate.
 
 ### Chaos Regeneration
 Holding down the secondary fire button will gradually convert your Chaos Energy to Rings by a factor of 4. This can be used to heal yourself in a tight spot.
